@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+    <head>
+        <meta charset="UTF-8"/>
+        <title>Tuscany Menu</title>
+        <link rel="stylesheet" href="w16_Tuscany.css">
+         <script>
+        function showSpecials() {
+            document.querySelector(".Specials").classList.add("show");
+        }
+
+        function hideSpecials() {
+            document.querySelector(".Specials").classList.remove("show");
+        }
+    </script>
+    </head>
+    <body>
+        <button onclick="showSpecials()">Show Specials</button>
+        <button onclick="hideSpecials()">Hide Specials</button>
+        <article>
+            <p><strong>A Taste of Tuscany</strong></p>
+            <p><strong>Italian Restaurant</strong></p>
+            <p>234 Arezzo Avenue</p>
+            <p>Sherwood Park</p>
+            <p><img src="https://torontolife.mblycdn.com/tl/resized/2025/06/w1280/toronto-restaurants-florin-italian-financial-district-spread.jpg" alt="spagheti image" width="250" height="200"/></p>
+            <ul class="center-list">
+                <li>Fine Italian Dining</li>
+                <li><a href="w14_specials.html">Daily Specials</a></li>
+                <li>Licensed</li>
+                <li>Banquet Room</li>
+                <li>Open Daily Until 11 pm</li>
+                <li>Eat In, Take Out, Delivery</li>
+                <li>Call 780.555.1234</li>
+            </ul>
+        </article>
+
+        <article class="Specials">
+            <p><strong>Today&apos;s Special</strong></p>
+            <p><em>Valigette</em> (Beef Rolls)</p>
+            <p>$14.95</p>
+            <p><img src="https://www.allrecipes.com/thmb/DZLFEwAZT2vRyo9-XjzUoALJFyI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/19356-spaghetti-italian-VAT-Beauty-4x3-af05b7565e014c16b1c5f86d45a18738.jpg" alt = "spagheti image" width="250" height="200"/></p>
+            <p>Includes any two of:</p>
+            <ol class="center-list">
+                <li><em>Pasta e Fagioli</em></li>
+                <li><em>Ravioli Nudi</em></li>
+                <li><em>Fettunta</em></li>
+                <li><em>Crostini con Salsiccia</em></li>
+                <li><em>Ribollita</em></li>
+            </ol>
+            <p><a href="w14_Tuscany.html">Home</a></p>
+        </article>
+    </body>
+</html>
+    

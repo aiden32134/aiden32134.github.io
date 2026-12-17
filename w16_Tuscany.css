@@ -1,0 +1,27 @@
+article {
+    padding: 20px;
+    text-align: center;
+}
+
+article.Specials {
+    background-color: white;
+    border: 2px solid black;
+    padding: 20px;
+    width: 350px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 5px 5px 10px gray;
+    display: none;
+}
+
+article.Specials.show {
+    display: block;
+}
+
+.center-list {
+    text-align: center;
+    display: inline-block;
+    padding-left: 20px;
+}
